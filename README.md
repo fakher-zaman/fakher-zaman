@@ -174,7 +174,7 @@
 <a href="mailto:fakherzamanofficial@gmail.com" target="_blank">
 <img src="./gmail.png" width=50 height=50 alt="fakherzamanofficial@gmail.com" style="margin-bottom: 5px;" />
 </a>
-<a href="https://x.com/fakherzamanpk" target="_blank">
+<a href="https://x.com/fakherzaman09" target="_blank">
 <img src="./twitter.png" width=50 height=50 alt="fakherzamanpk" style="margin-bottom: 5px;" />
 </a>
 <a href="https://www.instagram.com/fakherzaman.pk" target="_blank">
