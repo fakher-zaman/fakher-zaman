@@ -22,7 +22,7 @@
 <!--End Intro-->
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Fakher-Zaman&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="Fakher-Zaman" style="padding-right:20px;" />
+  <img src="https://komarev.com/ghpvc/?username=fakher-zaman&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="fakher-zaman" style="padding-right:20px;" />
 </p>
 
 <h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ & Tools</h2>
@@ -101,11 +101,11 @@
 <!--Trophies Section-->
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
 <p align="center">
-  <a href="https://github.com/Fakher-Zaman">
+  <a href="https://github.com/fakher-zaman">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=Fakher-Zaman&no-bg=true&row=2&column=6&margin-w=20&margin-h=20&theme=monokai">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=Fakher-Zaman&no-bg=true&row=2&column=6&margin-w=20&margin-h=20">
-      <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=Fakher-Zaman&no-bg=true&no-frame=true&row=2&column=6&margin-w=20&margin-h=20">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=fakher-zaman&no-bg=true&row=2&column=6&margin-w=20&margin-h=20&theme=monokai">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=fakher-zaman&no-bg=true&row=2&column=6&margin-w=20&margin-h=20">
+      <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=fakher-zaman&no-bg=true&no-frame=true&row=2&column=6&margin-w=20&margin-h=20">
     </picture>
   </a>
 </p>
@@ -118,16 +118,16 @@
     <td width="50%">
       <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
       <p align="center">
-        <a href="https://github.com/Fakher-Zaman">
-          <img align="center" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=Fakher-Zaman&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
+        <a href="https://github.com/fakher-zaman">
+          <img align="center" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=fakher-zaman&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
         </a>
       </p>
     </td>
     <td width="50%">
       <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
       <p align="center">
-        <a href="https://github.com/Fakher-Zaman">
-          <img align="center" src="https://github-readme-streak-stats-mu-flame.vercel.app/?user=Fakher-Zaman&theme=nightowl&background=0,000000,441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" alt="Streak Stats" />
+        <a href="https://github.com/fakher-zaman">
+          <img align="center" src="https://github-readme-streak-stats-mu-flame.vercel.app/?user=fakher-zaman&theme=nightowl&background=0,000000,441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" alt="Streak Stats" />
         </a>
       </p>
     </td>
@@ -136,16 +136,16 @@
     <td width="50%">
       <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
       <p align="center">
-        <a href="https://github.com/Fakher-Zaman/storyblok-mcp-server">
-          <img align="center" width="470" src="https://github-readme-stats-xi-seven-23.vercel.app/api/pin/?username=Fakher-Zaman&repo=fixiqo-api&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Awesome-Dev-Portfolios" />
+        <a href="https://github.com/fakher-zaman/storyblok-mcp-server">
+          <img align="center" width="470" src="https://github-readme-stats-xi-seven-23.vercel.app/api/pin/?username=fakher-zaman&repo=fixiqo-api&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Awesome-Dev-Portfolios" />
         </a>
       </p>
     </td>
     <td width="50%">
       <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
       <p align="center">
-        <a href="https://github.com/Fakher-Zaman">
-          <img align="center" src="https://github-repository-contribution-stat-green.vercel.app/api?username=Fakher-Zaman&limit=2&theme=nightowl&show_owner=true&combine_all_yearly_contributions=false&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Top Repo" />
+        <a href="https://github.com/fakher-zaman">
+          <img align="center" src="https://github-repository-contribution-stat-green.vercel.app/api?username=fakher-zaman&limit=2&theme=nightowl&show_owner=true&combine_all_yearly_contributions=false&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Top Repo" />
         </a>
       </p>
     </td>
@@ -156,7 +156,7 @@
 <!--Contribution Graph-->
 <h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fakher-Zaman&bg_color=220a28&&color=ffffff&line=c56a90&point=ffeb95&area=false&hide_border=false" border-radius="15">
+    <img src="https://activity-graph-kappa.vercel.app/graph?username=fakher-zaman&bg_color=220a28&&color=ffffff&line=c56a90&point=ffeb95&area=false&hide_border=false" border-radius="15">
 </div>
 
 <!--Dynamic Quote card updates everyday at 12 PM-->
@@ -180,8 +180,8 @@
 <a href="https://www.instagram.com/fakherzaman.pk" target="_blank">
 <img src="./instagram.png" width=50 height=50 alt="fakherzaman.pk" style="margin-bottom: 5px;" />
 </a>
-<a href="https://www.github.com/Fakher-Zaman" target="_blank">
-<img src="./github.png" width=50 height=50 alt="Fakher-Zaman" style="margin-bottom: 5px;" />
+<a href="https://www.github.com/fakher-zaman" target="_blank">
+<img src="./github.png" width=50 height=50 alt="fakher-zaman" style="margin-bottom: 5px;" />
 </a>
 <a href="https://www.linkedin.com/in/fakher-zaman-engineer/" target="_blank">
 <img src="./linkedin.png" width=50 height=50 alt="linkedin" style="margin-bottom: 5px;" />
@@ -201,7 +201,7 @@
 
 <!--Buy me a coffee-->
 <div align="center">
-  <a href="https://www.buymeacoffee.com/Fakher-Zaman" target="_blank">
+  <a href="https://www.buymeacoffee.com/fakher-zaman" target="_blank">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 40px !important;width: 200px !important;" >
   </a>
 </div>
