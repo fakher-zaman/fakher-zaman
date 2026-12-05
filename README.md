@@ -13,7 +13,7 @@
 
 - ✨ Student of life :)
 - 🌱 I'm currently learning many things, I believe that everyday is a learning opportunity.
-- 🔭 I'm currently working on [Swake.io](https://swake.io)
+- 🔭 I'm currently working at [BolTech Solutions](https://boltechsolutions.com)
 - 🤝 I'm looking for help with **Content Creators**
 - 💬 Ask me about **React Js**
 - 🤍 Contributing to Open Source.
